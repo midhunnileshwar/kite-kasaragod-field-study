@@ -54,12 +54,8 @@
     }
 
     .brand h1 { font-size: 1.15rem; font-weight: 700; line-height: 1.3; }
-    .brand p { font-size: 0.82rem; opacity: 0.9; }
 
-    .nav-tabs {
-      display: flex;
-      gap: 8px;
-    }
+    .nav-tabs { display: flex; gap: 8px; }
 
     .tab-btn {
       background: rgba(255,255,255,0.16);
@@ -73,16 +69,9 @@
       cursor: pointer;
     }
 
-    .tab-btn.active {
-      background: #fff;
-      color: var(--primary);
-    }
+    .tab-btn.active { background: #fff; color: var(--primary); }
 
-    .container {
-      max-width: 860px;
-      margin: 18px auto;
-      padding: 0 14px;
-    }
+    .container { max-width: 860px; margin: 18px auto; padding: 0 14px; }
 
     .status-bar {
       background: #e0f2fe;
@@ -127,20 +116,11 @@
       white-space: nowrap;
     }
 
-    .card-header h2 {
-      font-size: 1.08rem;
-      color: var(--primary);
-    }
+    .card-header h2 { font-size: 1.08rem; color: var(--primary); }
 
-    .grid-2 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
-    }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 
-    @media (max-width: 640px) {
-      .grid-2 { grid-template-columns: 1fr; }
-    }
+    @media (max-width: 640px) { .grid-2 { grid-template-columns: 1fr; } }
 
     .form-group { margin-bottom: 14px; }
 
@@ -150,6 +130,17 @@
       font-size: 0.92rem;
       margin-bottom: 5px;
       color: #1e293b;
+    }
+
+    .auto-badge {
+      display: inline-block;
+      background: #dcfce7;
+      color: #166534;
+      font-size: 0.72rem;
+      padding: 1px 7px;
+      border-radius: 12px;
+      margin-left: 6px;
+      font-weight: 700;
     }
 
     .sub-hint {
@@ -182,12 +173,6 @@
       box-shadow: 0 0 0 3px rgba(30, 107, 184, 0.12);
     }
 
-    input[readonly] {
-      background: #f8fafc;
-      font-weight: 700;
-      color: var(--primary);
-    }
-
     textarea { min-height: 76px; resize: vertical; }
 
     .school-info-pill {
@@ -201,6 +186,12 @@
       display: none;
     }
 
+    .school-info-pill.warn {
+      background: #fef3c7;
+      border-color: #fcd34d;
+      color: #92400e;
+    }
+
     .qual-box {
       background: #f8fafc;
       border: 1px solid #e2e8f0;
@@ -212,25 +203,10 @@
 
     .qual-box.lkj { border-left-color: var(--accent); }
 
-    .qual-title {
-      font-weight: 700;
-      font-size: 0.95rem;
-      color: #0f172a;
-      margin-bottom: 4px;
-    }
+    .qual-title { font-weight: 700; font-size: 0.95rem; color: #0f172a; margin-bottom: 4px; }
+    .qual-prompt { font-size: 0.85rem; color: #334155; margin-bottom: 10px; }
 
-    .qual-prompt {
-      font-size: 0.85rem;
-      color: #334155;
-      margin-bottom: 10px;
-    }
-
-    .rating-row {
-      display: flex;
-      gap: 6px;
-      flex-wrap: wrap;
-      margin-bottom: 10px;
-    }
+    .rating-row { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
 
     .rating-row label {
       flex: 1;
@@ -310,12 +286,7 @@
       background: #fff;
     }
 
-    .preview-item img {
-      width: 100%;
-      height: 100px;
-      object-fit: cover;
-      display: block;
-    }
+    .preview-item img { width: 100%; height: 100px; object-fit: cover; display: block; }
 
     .preview-item button {
       position: absolute;
@@ -339,12 +310,7 @@
       padding: 5px 6px;
     }
 
-    .action-bar {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-top: 16px;
-    }
+    .action-bar { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
 
     .btn {
       padding: 12px 18px;
@@ -365,10 +331,8 @@
     .btn-primary { background: var(--primary); color: #fff; }
     .btn-secondary { background: #e2e8f0; color: #0f172a; }
     .btn-success { background: var(--success); color: #fff; }
-
     .btn:disabled { opacity: 0.6; cursor: not-allowed; }
 
-    /* Dashboard */
     .hidden { display: none !important; }
 
     .stat-cards {
@@ -389,18 +353,8 @@
     .stat-num { font-size: 1.6rem; font-weight: 700; color: var(--primary); }
     .stat-lbl { font-size: 0.8rem; color: var(--muted); }
 
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.84rem;
-    }
-
-    th, td {
-      padding: 9px 10px;
-      border-bottom: 1px solid #e2e8f0;
-      text-align: left;
-    }
-
+    table { width: 100%; border-collapse: collapse; font-size: 0.84rem; }
+    th, td { padding: 9px 10px; border-bottom: 1px solid #e2e8f0; text-align: left; }
     th { background: #f8fafc; font-weight: 700; color: var(--primary); }
 
     .loader-overlay {
@@ -416,12 +370,7 @@
       padding: 20px;
     }
 
-    .loader-box {
-      background: #1e293b;
-      padding: 24px 30px;
-      border-radius: 14px;
-      max-width: 340px;
-    }
+    .loader-box { background: #1e293b; padding: 24px 30px; border-radius: 14px; max-width: 340px; }
   </style>
 </head>
 <body>
@@ -440,7 +389,6 @@
 
 <div class="container">
 
-  <!-- Status & Offline Queue Bar -->
   <div class="status-bar">
     <span id="netStatus">🟢 ഓൺലൈൻ / Online — ഡാറ്റ നേരിട്ട് സമർപ്പിക്കാം</span>
     <div>
@@ -462,8 +410,22 @@
 
       <div class="grid-2">
         <div class="form-group">
-          <label class="field-label">എം.ടി.യുടെ പേര് / Master Trainer Name *</label>
-          <input type="text" id="mtName" required placeholder="ഉദാ: മിഥുൻ ടി വി / Midhun T V">
+          <label class="field-label">
+            എം.ടി.യുടെ പേര് / Master Trainer Name *
+            <span id="mtAutoBadge" class="auto-badge hidden">Auto-filled</span>
+          </label>
+          <select id="mtName" required onchange="handleMtSelect(this.value)">
+            <option value="">-- എം.ടി.യെ തിരഞ്ഞെടുക്കുക / Select Master Trainer --</option>
+            <option value="കിരൺ കുമാർ / Kiran Kumar">1. കിരൺ കുമാർ / Kiran Kumar</option>
+            <option value="പ്രവീൺ കുമാർ / Praveen Kumar">2. പ്രവീൺ കുമാർ / Praveen Kumar</option>
+            <option value="അബ്ദുൽ ഖാദർ / Abdul Khader">3. അബ്ദുൽ ഖാദർ / Abdul Khader</option>
+            <option value="അബ്ദുൽ ജമാൽ എൻ. ഇ / Abdul Jamal N E">4. അബ്ദുൽ ജമാൽ എൻ. ഇ / Abdul Jamal N E</option>
+            <option value="ബാബു എൻ. കെ / Babu N K">5. ബാബു എൻ. കെ / Babu N K</option>
+            <option value="മിഥുൻ ടി വി / Midhun T V">6. മിഥുൻ ടി വി / Midhun T V</option>
+            <option value="അഖില സി എ / Akhila C A">7. അഖില സി എ / Akhila C A</option>
+            <option value="OTHER">മറ്റുള്ളവർ / Other MT (Type Name)</option>
+          </select>
+          <input type="text" id="mtOtherName" class="hidden" style="margin-top:8px;" placeholder="എം.ടി.യുടെ പേര് ടൈപ്പ് ചെയ്യുക / Enter MT Name" oninput="localStorage.setItem('kite_mt_other', this.value)">
         </div>
         <div class="form-group">
           <label class="field-label">സന്ദർശന തീയതി / Date of Visit *</label>
@@ -473,7 +435,7 @@
 
       <div class="grid-2">
         <div class="form-group">
-          <label class="field-label">ഉപജില്ല തിരഞ്ഞെടുക്കുക / Select Sub-District *</label>
+          <label class="field-label">1. ഉപജില്ല തിരഞ്ഞെടുക്കുക / Select Sub-District *</label>
           <select id="subDistrict" required onchange="onSubDistrictChange()">
             <option value="">-- ഉപജില്ല തിരഞ്ഞെടുക്കുക / Choose Sub-District --</option>
             <option value="ബേക്കൽ / Bekal">1. ബേക്കൽ / Bekal</option>
@@ -487,16 +449,22 @@
         </div>
 
         <div class="form-group">
-          <label class="field-label">സ്കൂൾ തിരയുക / Search & Select School *</label>
-          <input type="text" id="schoolSearch" list="schoolOptions" placeholder="സ്കൂൾ പേരോ കോഡോ ടൈപ്പ് ചെയ്യുക / Type name or code..." oninput="onSchoolSelect()" required>
-          <datalist id="schoolOptions"></datalist>
+          <label class="field-label">2. സ്കൂൾ തിരയുക (ഓപ്ഷണൽ) / Filter School by Name or Code</label>
+          <input type="text" id="schoolFilter" placeholder="ആദ്യം ഉപജില്ല തിരഞ്ഞെടുക്കുക / Select Sub-District first" oninput="onSchoolFilter()" disabled>
         </div>
+      </div>
+
+      <div class="form-group">
+        <label class="field-label">3. സ്കൂൾ തിരഞ്ഞെടുക്കുക (പോപ്പ്-അപ്പ് ലിസ്റ്റ്) / Select School from List *</label>
+        <select id="schoolDropdown" onchange="onSchoolDropdownChange()" disabled>
+          <option value="">-- ആദ്യം ഉപജില്ല തിരഞ്ഞെടുക്കുക / Select Sub-District first --</option>
+        </select>
       </div>
 
       <div class="grid-2">
         <div class="form-group">
           <label class="field-label">സ്കൂൾ കോഡ് / School Code *</label>
-          <input type="text" id="schoolCode" required placeholder="ഓട്ടോമാറ്റിക് / Auto-filled">
+          <input type="text" id="schoolCode" required placeholder="സ്കൂൾ തിരഞ്ഞെടുക്കുമ്പോൾ തനിയെ വരും">
         </div>
         <div class="form-group">
           <label class="field-label">സ്കൂൾ പേര് (ഇംഗ്ലീഷ് & മലയാളം) / School Name *</label>
@@ -545,7 +513,6 @@
         </div>
       </div>
 
-      <!-- DS Qualitative Questions -->
       <div class="qual-box">
         <div class="qual-title">1. ലാബ് സജ്ജീകരണവും അധ്യാപകരുടെ ഫെസിലിറ്റേറ്റർ പങ്കും / Lab Readiness & Teacher Facilitation</div>
         <div class="qual-prompt">
@@ -596,7 +563,6 @@
         <textarea id="ds_q5_obs" placeholder="നിരീക്ഷണം രേഖപ്പെടുത്തുക / Write qualitative observation..."></textarea>
       </div>
 
-      <!-- DS Photo Proof -->
       <div class="form-group">
         <label class="field-label">ഡിജിറ്റൽ സ്ക്വയർ തെളിവുകൾ (ഫോട്ടോകൾ) / Digital Square Photo Proofs (Max 3)</label>
         <div class="privacy-banner">
@@ -634,7 +600,6 @@
         </div>
       </div>
 
-      <!-- Module 1: Digital Music -->
       <div class="qual-box lkj">
         <div class="qual-title">1. ഡിജിറ്റൽ സംഗീതം (LMMS) / Digital Music</div>
         <div class="qual-prompt">
@@ -645,7 +610,6 @@
         <textarea id="lkj_music_obs" placeholder="LMMS പ്രവർത്തന നിരീക്ഷണം / Observation on Digital Music..."></textarea>
       </div>
 
-      <!-- Module 2: Programming -->
       <div class="qual-box lkj">
         <div class="qual-title">2. പ്രോഗ്രാമിങ് (Scratch) / Programming & Computational Thinking</div>
         <div class="qual-prompt">
@@ -656,7 +620,6 @@
         <textarea id="lkj_prog_obs" placeholder="Scratch പ്രോഗ്രാമിങ് നിരീക്ഷണം / Observation on Scratch..."></textarea>
       </div>
 
-      <!-- Module 3: Graphic Designing -->
       <div class="qual-box lkj">
         <div class="qual-title">3. ഗ്രാഫിക് ഡിസൈനിങ് (Inkscape) / Graphic Designing</div>
         <div class="qual-prompt">
@@ -667,7 +630,6 @@
         <textarea id="lkj_gfx_obs" placeholder="Inkscape ചിത്രരചന നിരീക്ഷണം / Observation on Inkscape products..."></textarea>
       </div>
 
-      <!-- Module 4: Electronics -->
       <div class="qual-box lkj">
         <div class="qual-title">4. ഇലക്ട്രോണിക്സ് / Electronics & Paper Circuits</div>
         <div class="qual-prompt">
@@ -678,7 +640,6 @@
         <textarea id="lkj_elec_obs" placeholder="ഇലക്ട്രോണിക്സ് പ്രവർത്തന നിരീക്ഷണം / Observation on Electronics..."></textarea>
       </div>
 
-      <!-- Module 5: Cyber Safety -->
       <div class="qual-box lkj">
         <div class="qual-title">5. സൈബർ സുരക്ഷ / Cyber Safety & Digital Citizenship</div>
         <div class="qual-prompt">
@@ -689,7 +650,6 @@
         <textarea id="lkj_cyber_obs" placeholder="സൈബർ സുരക്ഷ നിരീക്ഷണം / Observation on Cyber Safety..."></textarea>
       </div>
 
-      <!-- Module 6: Animation -->
       <div class="qual-box lkj">
         <div class="qual-title">6. അനിമേഷൻ (TupiTube Desk) / Animation</div>
         <div class="qual-prompt">
@@ -700,7 +660,6 @@
         <textarea id="lkj_anim_obs" placeholder="TupiTube അനിമേഷൻ നിരീക്ഷണം / Observation on Animation..."></textarea>
       </div>
 
-      <!-- LKJ Photo Proofs -->
       <div class="form-group">
         <label class="field-label">ലിറ്റിൽ കൈറ്റ്സ് ജൂനിയർ ഉൽപ്പന്നങ്ങളുടെ ഫോട്ടോകൾ / Student Product Proofs (Max 4)</label>
         <span class="sub-hint">Inkscape ചിത്രങ്ങൾ, Scratch കോഡ്/ഗെയിം, Light-up കാർഡുകൾ, TupiTube പ്രോജക്റ്റുകൾ എന്നിവയുടെ ഫോട്ടോകൾ അപ്‌ലോഡ് ചെയ്യുക (ഓരോ ഫോട്ടോയ്ക്കും താഴെ മൊഡ്യൂൾ പേര് നൽകാം).</span>
@@ -825,7 +784,7 @@
   // =========================================================================
   // CONFIGURATION: Paste your deployed Google Apps Script Web App URL below
   // =========================================================================
-  const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbweuegRtqiUdT3PcxOuAe8qZF4uErj4uCWGuXLA6r3WZ1zITzN9GCfw0dyZm0Fu0_XV/exec";
+  const APPS_SCRIPT_URL = "YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE";
 
   const RATING_LEVELS = [
     { val: "1", label: "1 - പ്രാരംഭം\nEmerging" },
@@ -842,12 +801,11 @@
 
   let photoStore = { ds: [], lkj: [] };
   let dashboardRecords = [];
+  let currentSubSchools = [];
 
-  // Initialize UI
   document.addEventListener("DOMContentLoaded", () => {
     document.getElementById("visitDate").valueAsDate = new Date();
-    const savedMt = localStorage.getItem("kite_mt_name");
-    if (savedMt) document.getElementById("mtName").value = savedMt;
+    initMtAutoFill();
 
     RATING_IDS.forEach(id => renderRatingScale(id));
     updateNetworkStatus();
@@ -855,6 +813,57 @@
     window.addEventListener("online", updateNetworkStatus);
     window.addEventListener("offline", updateNetworkStatus);
   });
+
+  // Auto-fill Master Trainer dropdown from URL (?mt=...) or localStorage
+  function initMtAutoFill() {
+    const params = new URLSearchParams(window.location.search);
+    const urlMt = params.get("mt");
+    const savedMt = urlMt || localStorage.getItem("kite_mt_name") || "";
+    const selectEl = document.getElementById("mtName");
+
+    if (savedMt) {
+      const optionExists = Array.from(selectEl.options).some(opt => opt.value === savedMt);
+      if (optionExists) {
+        selectEl.value = savedMt;
+        handleMtSelect(savedMt);
+      } else {
+        selectEl.value = "OTHER";
+        handleMtSelect("OTHER");
+        document.getElementById("mtOtherName").value = savedMt;
+      }
+    }
+  }
+
+  function handleMtSelect(val) {
+    const badge = document.getElementById("mtAutoBadge");
+    const otherInput = document.getElementById("mtOtherName");
+
+    if (val === "OTHER") {
+      otherInput.classList.remove("hidden");
+      otherInput.required = true;
+      otherInput.value = localStorage.getItem("kite_mt_other") || "";
+      localStorage.setItem("kite_mt_name", "OTHER");
+      badge.classList.remove("hidden");
+    } else if (val) {
+      otherInput.classList.add("hidden");
+      otherInput.required = false;
+      localStorage.setItem("kite_mt_name", val);
+      badge.classList.remove("hidden");
+    } else {
+      otherInput.classList.add("hidden");
+      otherInput.required = false;
+      localStorage.removeItem("kite_mt_name");
+      badge.classList.add("hidden");
+    }
+  }
+
+  function getSelectedMtName() {
+    const sel = document.getElementById("mtName").value;
+    if (sel === "OTHER") {
+      return document.getElementById("mtOtherName").value.trim();
+    }
+    return sel;
+  }
 
   function renderRatingScale(containerId) {
     const el = document.getElementById(containerId);
@@ -880,61 +889,105 @@
     }
   }
 
-  // Populate schools when Sub-district changes
   function onSubDistrictChange() {
     const sub = document.getElementById("subDistrict").value;
-    const datalist = document.getElementById("schoolOptions");
-    const searchInput = document.getElementById("schoolSearch");
+    const filterInput = document.getElementById("schoolFilter");
+    const dropdown = document.getElementById("schoolDropdown");
     const codeInput = document.getElementById("schoolCode");
     const nameInput = document.getElementById("schoolFullName");
     const pill = document.getElementById("schoolMetaPill");
 
-    datalist.innerHTML = "";
-    searchInput.value = "";
+    filterInput.value = "";
     codeInput.value = "";
     nameInput.value = "";
     pill.style.display = "none";
+    pill.classList.remove("warn");
 
-    const list = (typeof KASARAGOD_SCHOOLS !== "undefined" && KASARAGOD_SCHOOLS[sub]) ? KASARAGOD_SCHOOLS[sub] : [];
-
-    if (list.length === 0 && sub !== "") {
-      searchInput.placeholder = "സ്കൂൾ പേര് നേരിട്ട് ടൈപ്പ് ചെയ്യുക / Enter school name manually";
-      codeInput.readOnly = false;
-      nameInput.readOnly = false;
-      pill.style.display = "block";
-      pill.innerHTML = "ℹ️ ഈ ഉപജില്ലയിലെ സ്കൂൾ കോഡും പേരും താഴെയുള്ള ബോക്സുകളിൽ നേരിട്ട് ടൈപ്പ് ചെയ്യുക / Enter School Code & Name directly below.";
+    if (!sub) {
+      currentSubSchools = [];
+      filterInput.disabled = true;
+      filterInput.placeholder = "ആദ്യം ഉപജില്ല തിരഞ്ഞെടുക്കുക / Select Sub-District first";
+      dropdown.disabled = true;
+      dropdown.innerHTML = `<option value="">-- ആദ്യം ഉപജില്ല തിരഞ്ഞെടുക്കുക / Select Sub-District first --</option>`;
       return;
     }
 
-    searchInput.placeholder = `തിരയുക (${list.length} സ്കൂളുകൾ) / Search from ${list.length} schools...`;
-    codeInput.readOnly = false;
-    nameInput.readOnly = false;
+    if (typeof KASARAGOD_SCHOOLS === "undefined") {
+      currentSubSchools = [];
+      filterInput.disabled = true;
+      dropdown.disabled = true;
+      pill.style.display = "block";
+      pill.classList.add("warn");
+      pill.innerHTML = "⚠️ <strong>schools.js</strong> ഫയൽ ലോഡ് ആയിട്ടില്ല. GitHub Pages അപ്‌ഡേറ്റ് ആയ ശേഷം പേജ് Refresh (Ctrl+Shift+R) ചെയ്യുക / schools.js not loaded yet — please refresh.";
+      return;
+    }
 
-    list.forEach(s => {
-      const opt = document.createElement("option");
-      opt.value = `${s.code} - ${s.en} | ${s.ml}`;
-      datalist.appendChild(opt);
-    });
+    currentSubSchools = KASARAGOD_SCHOOLS[sub] || [];
+
+    if (currentSubSchools.length === 0) {
+      filterInput.disabled = true;
+      filterInput.placeholder = "നേരിട്ട് താഴെ ടൈപ്പ് ചെയ്യുക / Enter school below";
+      dropdown.disabled = true;
+      dropdown.innerHTML = `<option value="">-- ഈ ഉപജില്ലയിലെ സ്കൂൾ കോഡും പേരും താഴെ നേരിട്ട് നൽകുക / Enter manually below --</option>`;
+      pill.style.display = "block";
+      pill.classList.add("warn");
+      pill.innerHTML = "ℹ️ ഈ ഉപജില്ലയിലെ സ്കൂൾ ലിസ്റ്റ് ചേർത്തിട്ടില്ല — താഴെയുള്ള ബോക്സുകളിൽ സ്കൂൾ കോഡും പേരും നേരിട്ട് ടൈപ്പ് ചെയ്യുക / Enter School Code & Name directly below.";
+      return;
+    }
+
+    filterInput.disabled = false;
+    filterInput.placeholder = `പേരോ കോഡോ ടൈപ്പ് ചെയ്ത് തിരയുക (${currentSubSchools.length} സ്കൂളുകൾ)...`;
+    dropdown.disabled = false;
+    populateSchoolDropdown(currentSubSchools);
+
+    pill.style.display = "block";
+    pill.innerHTML = `📋 <strong>${currentSubSchools.length} സ്കൂളുകൾ</strong> ലഭ്യമാണ് — മുകളിലെ ലിസ്റ്റിൽ ക്ലിക്ക് ചെയ്ത് തിരഞ്ഞെടുക്കുക / Tap the dropdown above to choose a school.`;
   }
 
-  function onSchoolSelect() {
-    const sub = document.getElementById("subDistrict").value;
-    const val = document.getElementById("schoolSearch").value.trim();
-    const list = (typeof KASARAGOD_SCHOOLS !== "undefined" && KASARAGOD_SCHOOLS[sub]) ? KASARAGOD_SCHOOLS[sub] : [];
+  function populateSchoolDropdown(schoolsList) {
+    const dropdown = document.getElementById("schoolDropdown");
+    dropdown.innerHTML = `<option value="">-- സ്കൂൾ തിരഞ്ഞെടുക്കുക / Tap to Select School (${schoolsList.length}) --</option>` +
+      schoolsList.map(s => `<option value="${s.code}">${s.code} - ${s.en} | ${s.ml}</option>`).join("");
+  }
+
+  function onSchoolFilter() {
+    const q = document.getElementById("schoolFilter").value.trim().toLowerCase();
+    const filtered = !q
+      ? currentSubSchools
+      : currentSubSchools.filter(s =>
+          s.code.toLowerCase().includes(q) ||
+          s.en.toLowerCase().includes(q) ||
+          s.ml.toLowerCase().includes(q)
+        );
+
+    populateSchoolDropdown(filtered);
+
+    if (filtered.length === 1) {
+      document.getElementById("schoolDropdown").value = filtered[0].code;
+      onSchoolDropdownChange();
+    }
+  }
+
+  function onSchoolDropdownChange() {
+    const selectedCode = document.getElementById("schoolDropdown").value;
     const pill = document.getElementById("schoolMetaPill");
 
-    const match = list.find(s => `${s.code} - ${s.en} | ${s.ml}` === val || s.code === val);
+    if (!selectedCode) {
+      document.getElementById("schoolCode").value = "";
+      document.getElementById("schoolFullName").value = "";
+      return;
+    }
+
+    const match = currentSubSchools.find(s => s.code === selectedCode);
     if (match) {
       document.getElementById("schoolCode").value = match.code;
       document.getElementById("schoolFullName").value = `${match.en} / ${match.ml}`;
       pill.style.display = "block";
-      pill.innerHTML = `✅ തിരഞ്ഞെടുത്ത സ്കൂൾ: <strong>${match.ml}</strong> (${match.en}) | വിഭാഗം / Type: <strong>${match.type}</strong> | സെക്ഷൻ: <strong>${match.sec}</strong>`;
-    } else if (val.length > 2 && list.length === 0) {
-      document.getElementById("schoolFullName").value = val;
+      pill.classList.remove("warn");
+      pill.innerHTML = `✅ തിരഞ്ഞെടുത്ത സ്കൂൾ: <strong>${match.ml}</strong> (${match.en}) | കോഡ്: <strong>${match.code}</strong> | വിഭാഗം: <strong>${match.type}</strong> (${match.sec})`;
     }
   }
 
-  // Client-side image compression using HTML5 Canvas
   function compressImage(file, maxWidth = 1200, quality = 0.72) {
     return new Promise((resolve, reject) => {
       const reader = new FileReader();
@@ -952,8 +1005,7 @@
           canvas.height = h;
           const ctx = canvas.getContext("2d");
           ctx.drawImage(img, 0, 0, w, h);
-          const dataUrl = canvas.toDataURL("image/jpeg", quality);
-          resolve(dataUrl);
+          resolve(canvas.toDataURL("image/jpeg", quality));
         };
         img.onerror = reject;
         img.src = e.target.result;
@@ -1017,8 +1069,7 @@
   }
 
   function collectFormData() {
-    const mtName = document.getElementById("mtName").value.trim();
-    localStorage.setItem("kite_mt_name", mtName);
+    const mtName = getSelectedMtName();
 
     return {
       timestamp: new Date().toISOString(),
@@ -1028,7 +1079,6 @@
       schoolCode: document.getElementById("schoolCode").value.trim(),
       schoolName: document.getElementById("schoolFullName").value.trim(),
       programs: getCheckedValues("programs"),
-      // Digital Square
       dsSystems: document.getElementById("dsSystems").value,
       dsWorking: document.getElementById("dsWorking").value,
       dsModules: getCheckedValues("dsModules"),
@@ -1042,7 +1092,6 @@
       ds_q4_obs: document.getElementById("ds_q4_obs").value.trim(),
       ds_q5_rate: getRadioVal("ds_q5_rate"),
       ds_q5_obs: document.getElementById("ds_q5_obs").value.trim(),
-      // Little KITEs Junior
       lkjStatus: document.getElementById("lkjStatus").value,
       lkjStudents: document.getElementById("lkjStudents").value,
       lkj_music_rate: getRadioVal("lkj_music_rate"),
@@ -1057,17 +1106,14 @@
       lkj_cyber_obs: document.getElementById("lkj_cyber_obs").value.trim(),
       lkj_anim_rate: getRadioVal("lkj_anim_rate"),
       lkj_anim_obs: document.getElementById("lkj_anim_obs").value.trim(),
-      // Synthesis
       synConsumerCreator: document.getElementById("synConsumerCreator").value.trim(),
       synBottlenecks: document.getElementById("synBottlenecks").value.trim(),
       synBestPractices: document.getElementById("synBestPractices").value.trim(),
       followUpNeeded: document.getElementById("followUpNeeded").value,
-      // Photos
       photos: [...photoStore.ds, ...photoStore.lkj]
     };
   }
 
-  // Offline Queue Management
   function saveOfflineDraft() {
     const payload = collectFormData();
     if (!payload.subDistrict || !payload.schoolName) {
@@ -1156,18 +1202,22 @@
   });
 
   function resetFormKeepMt() {
-    const mt = document.getElementById("mtName").value;
+    const selectedMt = document.getElementById("mtName").value;
+    const otherMt = document.getElementById("mtOtherName").value;
     document.getElementById("studyForm").reset();
-    document.getElementById("mtName").value = mt;
+    document.getElementById("mtName").value = selectedMt;
+    handleMtSelect(selectedMt);
+    if (selectedMt === "OTHER") {
+      document.getElementById("mtOtherName").value = otherMt;
+    }
     document.getElementById("visitDate").valueAsDate = new Date();
-    document.getElementById("schoolMetaPill").style.display = "none";
+    onSubDistrictChange();
     photoStore = { ds: [], lkj: [] };
     renderPreviews("ds");
     renderPreviews("lkj");
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
-  // Dashboard Switching & Loading
   function switchTab(tab) {
     const formEl = document.getElementById("studyForm");
     const dashEl = document.getElementById("dashboardView");
@@ -1190,7 +1240,7 @@
 
   async function loadDashboardData() {
     const tbody = document.getElementById("visitsTableBody");
-    if (!APPS_SCRIPT_URL || APPS_SCRIPT_URL.includes("YOUR_GOOGLE_APPS_SCRIPT")) {
+    if (!APPS_SCRIPT_URL || APPS_SCRIPT_URL.includes("https://script.google.com/macros/s/AKfycbweuegRtqiUdT3PcxOuAe8qZF4uErj4uCWGuXLA6r3WZ1zITzN9GCfw0dyZm0Fu0_XV/exec")) {
       tbody.innerHTML = `<tr><td colspan="7" style="text-align:center;color:#b45309;">⚠️ Google Apps Script URL ഇതുവരെ index.html-ൽ നൽകിയിട്ടില്ല / Configure APPS_SCRIPT_URL in index.html first.</td></tr>`;
       return;
     }
